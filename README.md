@@ -33,7 +33,7 @@ I believe in learning through experimentation, building practical projects and c
 
 Currently, I am working as a:
 
-**Social Media Manager Intern at AMOTOS**
+**Social Media Manager Intern at AMSTOS**
 
 Alongside my professional journey, I explore robotics, embedded electronics, programming, video editing and cinematography.
 
@@ -44,7 +44,7 @@ Alongside my professional journey, I explore robotics, embedded electronics, pro
 - 🚁 Interested in Mini Drones & Embedded Systems
 - 🎬 Video Editing & Cinematography Enthusiast
 - 🔌 Exploring Electronics and IoT
-- 📱 Social Media Manager Intern at AMOTOS
+- 📱 Social Media Manager Intern at AMSTOS
 - 🚀 Always learning and experimenting
 
 ---
@@ -143,7 +143,7 @@ Hands-on experiments with microcontrollers, wireless communication and electroni
 
 # 💼 Professional Experience
 
-### AMOTOS | Social Media Manager Intern
+### AMSTOS | Social Media Manager Intern
 
 **Role: Social Media Management**
 
