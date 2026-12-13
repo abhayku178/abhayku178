@@ -33,7 +33,7 @@ I believe in learning through experimentation, building practical projects and c
 
 Currently, I am working as a:
 
-**Social Media Manager Intern at AMSTOS**
+**Social Media Manager Intern at VasVion**
 
 Alongside my professional journey, I explore robotics, embedded electronics, programming, video editing and cinematography.
 
@@ -143,7 +143,7 @@ Hands-on experiments with microcontrollers, wireless communication and electroni
 
 # 💼 Professional Experience
 
-### AMSTOS | Social Media Manager Intern
+### VasVion | Social Media Manager Intern
 
 **Role: Social Media Management**
 
