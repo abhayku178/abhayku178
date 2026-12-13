@@ -44,7 +44,7 @@ Alongside my professional journey, I explore robotics, embedded electronics, pro
 - 🚁 Interested in Mini Drones & Embedded Systems
 - 🎬 Video Editing & Cinematography Enthusiast
 - 🔌 Exploring Electronics and IoT
-- 📱 Social Media Manager Intern at AMSTOS
+- 📱 Social Media Manager Intern at VasVion
 - 🚀 Always learning and experimenting
 
 ---
